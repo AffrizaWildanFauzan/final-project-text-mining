@@ -51,13 +51,6 @@ streamlit run app.py
 
 Aplikasi terbuka di `http://localhost:8501`. Model tidak dilatih ulang: semua angka dibaca dari `output_clustering/`.
 
-## Deploy ke Streamlit Community Cloud
-
-1. Unggah isi folder ini ke repositori GitHub. Ukuran terbesar per file sekitar 18 MB, masih di bawah batas
-   GitHub 100 MB.
-2. Di <https://share.streamlit.io>, pilih **New app**, pilih repositori, lalu isi *Main file path* dengan `app.py`.
-3. Pilih Python 3.11 atau lebih baru.
-
 ## Memperbarui artefak setelah menjalankan ulang notebook
 
 Notebook di Colab menghasilkan `output_clustering.zip`. Bila notebook dijalankan ulang, misalnya setelah mengisi
