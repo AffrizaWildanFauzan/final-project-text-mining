@@ -1,0 +1,10 @@
+streamlit>=1.50
+altair>=5
+pandas>=2.2
+numpy>=2.0
+scikit-learn==1.6.1
+scipy
+joblib
+nltk
+matplotlib
+wordcloud

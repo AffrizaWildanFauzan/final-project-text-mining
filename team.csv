@@ -1,0 +1,6 @@
+Nama,NRP,Tahapan,Skenario pengujian
+(isi),(isi),"Pengumpulan data, cleaning, preprocessing termasuk P4",S1 — perbandingan preprocessing P1–P4
+(isi),(isi),EDA dan ekstraksi fitur,S2 — BoW vs TF-IDF
+(isi),(isi),Pemodelan dan tuning,S3 — variasi k; S5 — seleksi model final
+(isi),(isi),Evaluasi dan perbandingan algoritma,S4/S4b — K-Means vs Agglomerative Ward
+(isi),(isi),"Topic modelling, interpretasi, prototipe Streamlit",S6 — LDA dan NMF vs K-Means

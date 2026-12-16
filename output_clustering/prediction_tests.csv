@@ -1,0 +1,11 @@
+case,text,cluster,cluster_name,distance,status,distance_flag
+SQL injection,SQL injection in the login page allows data theft,4.0,sql injection / php / management,0.6745163965994864,ok,dalam P95 train
+XSS,Cross-site scripting in the comment field of a web plugin,15.0,site scripting / cross site / scripting xss,0.5474838130580094,ok,dalam P95 train
+Buffer overflow,Buffer overflow in the kernel driver causes a crash,6.0,overflow / buffer / stack,0.6336598562963038,ok,dalam P95 train
+Kosong,,,,,input kosong atau bukan teks,
+Spasi,   ,,,,input kosong atau bukan teks,
+Simbol,!!!,,,,kosong setelah preprocessing,
+Angka,1234567890,,,,kosong setelah preprocessing,
+Token asing,zzzxqvnnop qqqvzxwplm,,,,token tidak dikenal,
+Teks umum,This is a normal description of a sunny day.,11.0,file / traversal / missing authorization,0.9693369867851589,ok,dalam P95 train
+None,,,,,input kosong atau bukan teks,

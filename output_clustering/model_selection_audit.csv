@@ -1,0 +1,3 @@
+preprocessing,feature,k_selected,k_elbow,k_tolerance_rule,k_silhouette_max,silhouette,DBI,nmi_cwe,min_cluster,mean_ARI,size_fallback,stable,selected
+P4,TF-IDF,16,16,19,25,0.12527380993007295,3.0371312561197805,0.37208793256671013,165,0.6231993928048883,False,True,True
+P4,BoW,14,14,18,25,0.14466284877689728,2.622949377143109,0.35703292304105533,449,0.7453444960350621,False,True,False

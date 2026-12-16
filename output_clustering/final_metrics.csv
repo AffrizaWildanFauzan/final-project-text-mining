@@ -1,0 +1,2 @@
+algorithm,k,actual_k,silhouette,DBI,CH,inertia,runtime_s,min_cluster,n_eval,preprocessing,feature,partition,seed,mean_ARI,nmi_cwe,n_cwe_valid,cwe_coverage
+K-Means,16,16,0.12527380993007295,3.0371312561197805,325.0947986523266,9098.83419920469,1.6343411670000023,165,13330,P4,TF-IDF,train,42,0.6231993928048883,0.37208793256671013,11864,0.8900225056264066

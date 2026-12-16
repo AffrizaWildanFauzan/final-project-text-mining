@@ -1,0 +1,13 @@
+Tahap,Jumlah
+Data awal,280694
+Teks valid,280694
+ID CVE valid,280694
+Tahun >= 2020,146751
+CVE-ID unik,146751
+Deskripsi unik,137927
+Sampel sebelum preprocessing,15000
+Nonkosong pada semua mode,14995
+Korpus unik P1–P4,14812
+Train awal,13330
+Train layak semua representasi,13330
+Holdout terpisah,1482
